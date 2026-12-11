@@ -23,3 +23,6 @@ swift · c · qemu · metal · python · javascript · html · typescript · rea
   <img src="./profile/stats.svg" alt="github stats" height="165">
   <img src="./profile/top-langs.svg" alt="top languages" height="165">
 </p>
+
+### Contact me
+```alolaxd@proton.me```
