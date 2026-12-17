@@ -10,8 +10,9 @@ i build low-level stuff for apple platforms: virtualization, terminals and syste
 | --- | --- |
 | [pwnsh](https://github.com/alolaxd/pwnsh) | jailed ios terminal with elevated access |
 | [AndroiOS](https://github.com/alolaxd/AndroiOS) | android 16 (lineageos 23.2) on iphone and ipad: aarch64 vm via qemu with metal gpu acceleration |
-| [iTux](https://github.com/alolaxd/iTux) | Real linux on your iphone and ipad |
-| [command-center](https://github.com/alolaxd/command-center) | native macos dashboard: widget grid, menu bar terminal, ai agent monitor |
+| [iTux](https://github.com/alolaxd/iTux) |linux on your iphone and ipad |
+| [command-center](https://github.com/alolaxd/command-center) | native macos dashboard|
+| [PlayLoader](https://github.com/PlayLoader/PlayLoader) | sideloading on ios through Swift playgrounds|
 
 #### stack
 
@@ -26,3 +27,4 @@ swift · c · qemu · metal · python · javascript · html · typescript · rea
 
 ### Contact me
 ```alolaxd@proton.me```
+```@astr.is``` on discord
