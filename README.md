@@ -26,5 +26,6 @@ swift · c · qemu · metal · python · javascript · html · typescript · rea
 </p>
 
 ### Contact me
-```alolaxd@proton.me```
+```alolaxd@proton.me``` email
+
 ```@astr.is``` on discord
